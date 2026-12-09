@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>SFX Grimoire</title>
+<style>
+:root{--gold:#e8c86a;--gold2:#b39a4e;--ink:#f2ead4;--bg:#0e0d16}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -100px,#1c1832 0%,var(--bg) 60%);color:var(--ink);
+ font-family:Georgia,'Times New Roman',serif;min-height:100vh;padding-bottom:40px}
+.wrap{max-width:520px;margin:0 auto;padding:14px 14px 0}
+header{text-align:center;padding:22px 0 10px}
+h1{margin:0;font-size:30px;letter-spacing:.14em;color:var(--gold);text-shadow:0 0 18px rgba(232,200,106,.25)}
+.sub{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-top:6px}
+#search{width:100%;margin:14px 0 6px;padding:11px 14px;border-radius:12px;border:1px solid rgba(232,200,106,.35);
+ background:rgba(255,255,255,.05);color:var(--ink);font:15px Georgia,serif;outline:none}
+#search::placeholder{color:rgba(242,234,212,.4)}
+.row{display:flex;align-items:center;gap:10px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
+ border:1px solid rgba(232,200,106,.18);border-radius:14px;padding:10px 10px 10px 6px;margin:9px 0}
+.row img{width:40px;height:40px;object-fit:contain;flex:none;filter:drop-shadow(0 0 6px rgba(255,255,255,.25))}
+.meta{flex:1;min-width:0}
+.nm{font-size:16px;color:var(--ink)}
+.sb{font-size:11px;color:rgba(242,234,212,.55);font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btns{display:flex;gap:7px;flex:none}
+.pb{border:1px solid rgba(232,200,106,.5);background:rgba(232,200,106,.1);color:var(--gold);
+ border-radius:999px;padding:9px 13px;font:600 12px Georgia,serif;letter-spacing:.06em;cursor:pointer;white-space:nowrap}
+.pb.playing{background:var(--gold);color:#1a1526;box-shadow:0 0 14px rgba(232,200,106,.4)}
+.pb.off{opacity:.35}
+.pb small{display:block;font-size:9px;opacity:.75;letter-spacing:.1em}
+.empty{text-align:center;color:rgba(242,234,212,.4);padding:30px 0;font-style:italic}
+footer{text-align:center;color:rgba(242,234,212,.35);font-size:11px;margin-top:22px;letter-spacing:.08em}
+</style></head><body>
+<div class="wrap">
+<header><h1>SFX GRIMOIRE</h1><div class="sub">Spell sounds &middot; short &amp; extended</div></header>
+<input id="search" placeholder="search spells…" autocomplete="off">
+<div id="list"></div>
+<div class="empty" id="empty" style="display:none">no spell by that name</div>
+<footer>61 spells &middot; sounds play from your phone &middot; nothing to connect</footer>
+</div>
+<script>
+let SPELLS=[],A=null,ABTN=null,ASHORT=null,IDX=0;
+const $=s=>document.querySelector(s);
+async function init(){
+  SPELLS=(await (await fetch('spells.json')).json()).spells;
+  render('');
+  $('#search').addEventListener('input',e=>render(e.target.value.toLowerCase()));
+}
+function stop(){ if(A){A.pause();A=null;} if(ABTN){ABTN.classList.remove('playing');ABTN=null;} if(ASHORT){ASHORT.classList.remove('playing');ASHORT=null;} }
+function render(q){
+  const L=$('#list'); L.innerHTML=''; let n=0;
+  SPELLS.forEach(s=>{
+    if(q && !((s.name+' '+(s.subtitle||'')+' '+(s.type||'')).toLowerCase().includes(q))) return;
+    n++;
+    const d=document.createElement('div'); d.className='row';
+    const ic=s.icon?`<img src="${s.icon}" alt="" loading="lazy">`:'<img alt="">';
+    const longs=s.long?`<button class="pb" data-t="long">LONG<small>extended</small></button>`
+                      :`<button class="pb off" disabled>LONG<small>none</small></button>`;
+    d.innerHTML=`${ic}<div class="meta"><div class="nm">${s.name}</div><div class="sb">${s.subtitle||s.type||''}</div></div>
+      <div class="btns"><button class="pb" data-t="short">SHORT<small>01 / 05</small></button>${longs}</div>`;
+    const sb=d.querySelector('[data-t="short"]');
+    sb.dataset.i=0;
+    if(s.shorts.length) sb.onclick=()=>{ stop(); if(ABTN===sb){return;} IDX=(+sb.dataset.i);
+      A=new Audio(s.shorts[IDX]); ABTN=sb; ASHORT=sb;
+      A.play().then(()=>{sb.classList.add('playing');}).catch(()=>{});
+      A.onended=()=>{sb.classList.remove('playing');};
+      IDX=(IDX+1)%s.shorts.length; sb.dataset.i=IDX;
+      sb.querySelector('small').textContent=String(IDX+1).padStart(2,'0')+' / '+String(s.shorts.length).padStart(2,'0');
+    };
+    if(s.long){ const lb=d.querySelector('[data-t="long"]');
+      lb.onclick=()=>{ stop(); A=new Audio(s.long); ABTN=lb;
+        A.play().then(()=>{lb.classList.add('playing');}).catch(()=>{});
+        A.onended=()=>{lb.classList.remove('playing');};
+      };
+    }
+    L.appendChild(d);
+  });
+  $('#empty').style.display=n?'none':'block';
+}
+init();
+</script></body></html>

@@ -1,0 +1,1253 @@
+{
+ "spells": [
+  {
+   "key": "aberto",
+   "name": "Aberto",
+   "subtitle": "The Opening Charm",
+   "type": "Charm",
+   "pron": "ah-BARE-toh",
+   "colors": [
+    "#CDFFFF",
+    "#00797C"
+   ],
+   "bg": "#28292a",
+   "icon": "icons/aberto.png",
+   "shorts": [
+    "sounds/sfx_aberto_cast_01.mp3",
+    "sounds/sfx_aberto_cast_02.mp3",
+    "sounds/sfx_aberto_cast_03.mp3",
+    "sounds/sfx_aberto_cast_04.mp3",
+    "sounds/sfx_aberto_cast_05.mp3"
+   ],
+   "long": "sounds/long_aberto.mp3"
+  },
+  {
+   "key": "accio",
+   "name": "Accio",
+   "subtitle": "The Summoning Charm",
+   "type": "Charm",
+   "pron": "AH-key-oh",
+   "colors": [
+    "#41FFFF",
+    "#C88840"
+   ],
+   "bg": "#1E0F02",
+   "icon": "icons/accio.png",
+   "shorts": [
+    "sounds/sfx_accio_cast_01.mp3",
+    "sounds/sfx_accio_cast_02.mp3",
+    "sounds/sfx_accio_cast_03.mp3",
+    "sounds/sfx_accio_cast_04.mp3",
+    "sounds/sfx_accio_cast_05.mp3"
+   ],
+   "long": "sounds/long_accio.mp3"
+  },
+  {
+   "key": "aguamenti",
+   "name": "Aguamenti",
+   "subtitle": "The Water-Conjuring Charm",
+   "type": "Charm",
+   "pron": "AH-gwah-MEN-tee",
+   "colors": [
+    "#9000B8",
+    "#2D00B8",
+    "#415CEA"
+   ],
+   "bg": "#0B2417",
+   "icon": "icons/aguamenti.png",
+   "shorts": [
+    "sounds/sfx_aguamenti_cast_01.mp3",
+    "sounds/sfx_aguamenti_cast_02.mp3",
+    "sounds/sfx_aguamenti_cast_03.mp3",
+    "sounds/sfx_aguamenti_cast_04.mp3",
+    "sounds/sfx_aguamenti_cast_05.mp3"
+   ],
+   "long": "sounds/long_aguamenti.mp3"
+  },
+  {
+   "key": "alohomora",
+   "name": "Alohomora",
+   "subtitle": "The Unlocking Charm",
+   "type": "Charm",
+   "pron": "ah-LOH-ho-MOR-ah",
+   "colors": [
+    "#53FFF1"
+   ],
+   "bg": "#241C0A",
+   "icon": "icons/alohomora.png",
+   "shorts": [
+    "sounds/sfx_alohomora_cast_01.mp3",
+    "sounds/sfx_alohomora_cast_02.mp3",
+    "sounds/sfx_alohomora_cast_03.mp3",
+    "sounds/sfx_alohomora_cast_04.mp3",
+    "sounds/sfx_alohomora_cast_05.mp3"
+   ],
+   "long": "sounds/long_alohomora.mp3"
+  },
+  {
+   "key": "apparevestigium",
+   "name": "Appare Vestigium",
+   "subtitle": "The Tracking Spell",
+   "type": "Spell",
+   "pron": "ah-PAR-ay ves-TEE-jee-um",
+   "colors": [
+    "#FF8000"
+   ],
+   "bg": "#292911",
+   "icon": "icons/appare_vestigium.png",
+   "shorts": [
+    "sounds/sfx_appare_vestigium_cast_01.mp3",
+    "sounds/sfx_appare_vestigium_cast_02.mp3",
+    "sounds/sfx_appare_vestigium_cast_03.mp3",
+    "sounds/sfx_appare_vestigium_cast_04.mp3",
+    "sounds/sfx_appare_vestigium_cast_05.mp3"
+   ],
+   "long": "sounds/long_apparevestigium.mp3"
+  },
+  {
+   "key": "araniaexumai",
+   "name": "Arania Exumai",
+   "subtitle": "The Spider-Banishing Charm",
+   "type": "Charm",
+   "pron": "ah-RAHN-ee-ah EX-oo-may",
+   "colors": [
+    "#53FFF1"
+   ],
+   "bg": "#0E1C29",
+   "icon": "icons/arania_exumai.png",
+   "shorts": [
+    "sounds/sfx_arania_exumai_cast_01.mp3",
+    "sounds/sfx_arania_exumai_cast_02.mp3",
+    "sounds/sfx_arania_exumai_cast_03.mp3",
+    "sounds/sfx_arania_exumai_cast_04.mp3",
+    "sounds/sfx_arania_exumai_cast_05.mp3"
+   ],
+   "long": "sounds/long_araniaexumai.mp3"
+  },
+  {
+   "key": "ascendio",
+   "name": "Ascendio",
+   "subtitle": "The Ascension Charm",
+   "type": "Charm",
+   "pron": "ah-SEN-dee-oh",
+   "colors": [
+    "#FF8000"
+   ],
+   "bg": "#091B12",
+   "icon": "icons/ascendio.png",
+   "shorts": [
+    "sounds/sfx_ascendio_cast_01.mp3",
+    "sounds/sfx_ascendio_cast_02.mp3",
+    "sounds/sfx_ascendio_cast_03.mp3",
+    "sounds/sfx_ascendio_cast_04.mp3",
+    "sounds/sfx_ascendio_cast_05.mp3"
+   ],
+   "long": "sounds/long_ascendio.mp3"
+  },
+  {
+   "key": "bombarda",
+   "name": "Bombarda",
+   "subtitle": "The Bombardment Spell",
+   "type": "Charm",
+   "pron": "bom-BAR-dah",
+   "colors": [
+    "#980000",
+    "#FF8000"
+   ],
+   "bg": "#180D10",
+   "icon": "icons/bombarda.png",
+   "shorts": [
+    "sounds/sfx_bombarda_cast_01.mp3",
+    "sounds/sfx_bombarda_cast_02.mp3",
+    "sounds/sfx_bombarda_cast_03.mp3",
+    "sounds/sfx_bombarda_cast_04.mp3",
+    "sounds/sfx_bombarda_cast_05.mp3"
+   ],
+   "long": "sounds/long_bombarda.mp3"
+  },
+  {
+   "key": "brachiabindo",
+   "name": "Brachiabindo",
+   "subtitle": "The Limb-Binding Jinx",
+   "type": "Jinx",
+   "pron": "brah-kee-ah-BIN-do",
+   "colors": [
+    "#705922",
+    "#407338"
+   ],
+   "bg": "#0D1E19",
+   "icon": "icons/brachiabindo.png",
+   "shorts": [
+    "sounds/sfx_brachiabindo_cast_01.mp3",
+    "sounds/sfx_brachiabindo_cast_02.mp3",
+    "sounds/sfx_brachiabindo_cast_03.mp3",
+    "sounds/sfx_brachiabindo_cast_04.mp3",
+    "sounds/sfx_brachiabindo_cast_05.mp3"
+   ],
+   "long": "sounds/long_brachiabindo.mp3"
+  },
+  {
+   "key": "cantis",
+   "name": "Cantis",
+   "subtitle": "The Singing Charm",
+   "type": "Charm",
+   "pron": "KAN-tis",
+   "colors": [
+    "#E2008D"
+   ],
+   "bg": "#081522",
+   "icon": "icons/cantis.png",
+   "shorts": [
+    "sounds/sfx_cantis_cast_01.mp3",
+    "sounds/sfx_cantis_cast_02.mp3",
+    "sounds/sfx_cantis_cast_03.mp3",
+    "sounds/sfx_cantis_cast_04.mp3",
+    "sounds/sfx_cantis_cast_05.mp3"
+   ],
+   "long": "sounds/long_cantis.mp3"
+  },
+  {
+   "key": "colloportus",
+   "name": "Colloportus",
+   "subtitle": "The Locking Charm",
+   "type": "Charm",
+   "pron": "koh-low-POR-tus",
+   "colors": [
+    "#CDFFFF",
+    "#00797C"
+   ],
+   "bg": "#0a1c10",
+   "icon": "icons/colloportus.png",
+   "shorts": [
+    "sounds/sfx_colloportus_cast_01.mp3",
+    "sounds/sfx_colloportus_cast_02.mp3",
+    "sounds/sfx_colloportus_cast_03.mp3",
+    "sounds/sfx_colloportus_cast_04.mp3",
+    "sounds/sfx_colloportus_cast_05.mp3"
+   ],
+   "long": "sounds/long_colloportus.mp3"
+  },
+  {
+   "key": "colloshoo",
+   "name": "Colloshoo",
+   "subtitle": "The Stickfast Jinx",
+   "type": "Jinx",
+   "pron": "kawl-OH—shoo",
+   "colors": [
+    "#FF000D",
+    "#705922",
+    "#407338"
+   ],
+   "bg": "#182125",
+   "icon": "icons/colloshoo.png",
+   "shorts": [
+    "sounds/sfx_colloshoo_cast_01.mp3",
+    "sounds/sfx_colloshoo_cast_02.mp3",
+    "sounds/sfx_colloshoo_cast_03.mp3",
+    "sounds/sfx_colloshoo_cast_04.mp3",
+    "sounds/sfx_colloshoo_cast_05.mp3"
+   ],
+   "long": "sounds/long_colloshoo.mp3"
+  },
+  {
+   "key": "colovaria",
+   "name": "Colovaria",
+   "subtitle": "The Colour-Changing Charm",
+   "type": "Charm",
+   "pron": "ko-loh-VA-ree-ah",
+   "colors": [
+    "#FF1100",
+    "#53FFF1",
+    "#E2008D"
+   ],
+   "bg": "#0A0D0A",
+   "icon": "icons/colovaria.png",
+   "shorts": [
+    "sounds/sfx_colovaria_cast_01.mp3",
+    "sounds/sfx_colovaria_cast_02.mp3",
+    "sounds/sfx_colovaria_cast_03.mp3",
+    "sounds/sfx_colovaria_cast_04.mp3",
+    "sounds/sfx_colovaria_cast_05.mp3"
+   ],
+   "long": "sounds/long_colovaria.mp3"
+  },
+  {
+   "key": "confringo",
+   "name": "Confringo",
+   "subtitle": "The Blasting Curse",
+   "type": "Curse",
+   "pron": "con-FRING-oh",
+   "colors": [
+    "#980000",
+    "#FFC864"
+   ],
+   "bg": "#0D1311",
+   "icon": "icons/confringo.png",
+   "shorts": [
+    "sounds/sfx_confringo_cast_01.mp3",
+    "sounds/sfx_confringo_cast_02.mp3",
+    "sounds/sfx_confringo_cast_03.mp3",
+    "sounds/sfx_confringo_cast_04.mp3",
+    "sounds/sfx_confringo_cast_05.mp3"
+   ],
+   "long": "sounds/long_confringo.mp3"
+  },
+  {
+   "key": "confundo",
+   "name": "Confundo",
+   "subtitle": "The Confundus Charm",
+   "type": "Charm",
+   "pron": "con-FUN-doe",
+   "colors": [
+    "#FF452D",
+    "#E2008D"
+   ],
+   "bg": "#0C1210",
+   "icon": "icons/confundo.png",
+   "shorts": [
+    "sounds/sfx_confundo_cast_01.mp3",
+    "sounds/sfx_confundo_cast_02.mp3",
+    "sounds/sfx_confundo_cast_03.mp3",
+    "sounds/sfx_confundo_cast_04.mp3",
+    "sounds/sfx_confundo_cast_05.mp3"
+   ],
+   "long": "sounds/long_confundo.mp3"
+  },
+  {
+   "key": "depulso",
+   "name": "Depulso",
+   "subtitle": "The Banishing Charm",
+   "type": "Charm",
+   "pron": "de-PUHL-so",
+   "colors": [
+    "#E2008D",
+    "#C88840"
+   ],
+   "bg": "#0a0801",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_depulso_cast_01.mp3",
+    "sounds/sfx_depulso_cast_02.mp3",
+    "sounds/sfx_depulso_cast_03.mp3",
+    "sounds/sfx_depulso_cast_04.mp3",
+    "sounds/sfx_depulso_cast_05.mp3"
+   ],
+   "long": "sounds/long_depulso.mp3"
+  },
+  {
+   "key": "descendo",
+   "name": "Descendo",
+   "subtitle": "The Descending Charm",
+   "type": "Charm",
+   "pron": "deh-SEN-doh",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#000000",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_descendo_cast_01.mp3",
+    "sounds/sfx_descendo_cast_02.mp3",
+    "sounds/sfx_descendo_cast_03.mp3",
+    "sounds/sfx_descendo_cast_04.mp3",
+    "sounds/sfx_descendo_cast_05.mp3"
+   ],
+   "long": "sounds/long_descendo.mp3"
+  },
+  {
+   "key": "evanesco",
+   "name": "Evanesco",
+   "subtitle": "The Vanishing Spell",
+   "type": "Spell",
+   "pron": "ee-va-NES-koh",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#182e1f",
+   "icon": "icons/evanesco.png",
+   "shorts": [
+    "sounds/sfx_evanesco_cast_01.mp3",
+    "sounds/sfx_evanesco_cast_02.mp3",
+    "sounds/sfx_evanesco_cast_03.mp3",
+    "sounds/sfx_evanesco_cast_04.mp3",
+    "sounds/sfx_evanesco_cast_05.mp3"
+   ],
+   "long": "sounds/long_evanesco.mp3"
+  },
+  {
+   "key": "evertestatum",
+   "name": "Everte Statum",
+   "subtitle": "The Fly-Back Jinx",
+   "type": "Jinx",
+   "pron": "ee-VER-tay STAH-tum",
+   "colors": [
+    "#FF452D"
+   ],
+   "bg": "#140625",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_everte_statum_cast_01.mp3",
+    "sounds/sfx_everte_statum_cast_02.mp3",
+    "sounds/sfx_everte_statum_cast_03.mp3",
+    "sounds/sfx_everte_statum_cast_04.mp3",
+    "sounds/sfx_everte_statum_cast_05.mp3"
+   ],
+   "long": "sounds/long_evertestatum.mp3"
+  },
+  {
+   "key": "expectopatronum",
+   "name": "Expecto Patronum",
+   "subtitle": "The Patronus Charm",
+   "type": "Charm",
+   "pron": "eck-SPEK-toe pah-TROH-nuhm",
+   "colors": [
+    "#24FF64",
+    "#0015B2",
+    "#FFFC63"
+   ],
+   "bg": "#00183E",
+   "icon": "icons/expecto_patronum.png",
+   "shorts": [
+    "sounds/sfx_expecto_patronum_cast_01.mp3",
+    "sounds/sfx_expecto_patronum_cast_02.mp3",
+    "sounds/sfx_expecto_patronum_cast_03.mp3",
+    "sounds/sfx_expecto_patronum_cast_04.mp3",
+    "sounds/sfx_expecto_patronum_cast_05.mp3"
+   ],
+   "long": "sounds/long_expectopatronum.mp3"
+  },
+  {
+   "key": "expelliarmus",
+   "name": "Expelliarmus",
+   "subtitle": "The Disarming Charm",
+   "type": "Charm",
+   "pron": "eck-SPELL-ee-AR-muss",
+   "colors": [
+    "#980000"
+   ],
+   "bg": "#060500",
+   "icon": "icons/expelliarmus.png",
+   "shorts": [
+    "sounds/sfx_expelliarmus_cast_01.mp3",
+    "sounds/sfx_expelliarmus_cast_02.mp3",
+    "sounds/sfx_expelliarmus_cast_03.mp3",
+    "sounds/sfx_expelliarmus_cast_04.mp3",
+    "sounds/sfx_expelliarmus_cast_05.mp3"
+   ],
+   "long": "sounds/long_expelliarmus.mp3"
+  },
+  {
+   "key": "expulso",
+   "name": "Expulso",
+   "subtitle": "The Expulsion Spell",
+   "type": "Spell",
+   "pron": "eck-SPUHL-soh",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#1D3529",
+   "icon": "icons/expulso.png",
+   "shorts": [
+    "sounds/sfx_expulso_cast_01.mp3",
+    "sounds/sfx_expulso_cast_02.mp3",
+    "sounds/sfx_expulso_cast_03.mp3",
+    "sounds/sfx_expulso_cast_04.mp3",
+    "sounds/sfx_expulso_cast_05.mp3"
+   ],
+   "long": "sounds/long_expulso.mp3"
+  },
+  {
+   "key": "finestra",
+   "name": "Finestra",
+   "subtitle": "The Shattering Spell",
+   "type": "Spell",
+   "pron": "fih-NES-truh",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#082726",
+   "icon": "icons/finestra.png",
+   "shorts": [
+    "sounds/sfx_finestra_cast_01.mp3",
+    "sounds/sfx_finestra_cast_02.mp3",
+    "sounds/sfx_finestra_cast_03.mp3",
+    "sounds/sfx_finestra_cast_04.mp3",
+    "sounds/sfx_finestra_cast_05.mp3"
+   ],
+   "long": "sounds/long_finestra.mp3"
+  },
+  {
+   "key": "finite",
+   "name": "Finite",
+   "subtitle": "The General Counter-Spell",
+   "type": "Spell",
+   "pron": "fih-NEE-tay",
+   "colors": [
+    "#E2008D",
+    "#2141DB"
+   ],
+   "bg": "#7C3C2E",
+   "icon": "icons/finite.png",
+   "shorts": [
+    "sounds/sfx_finite_cast_01.mp3",
+    "sounds/sfx_finite_cast_02.mp3",
+    "sounds/sfx_finite_cast_03.mp3",
+    "sounds/sfx_finite_cast_04.mp3",
+    "sounds/sfx_finite_cast_05.mp3"
+   ],
+   "long": "sounds/long_finite.mp3"
+  },
+  {
+   "key": "flagrate",
+   "name": "Flagrate",
+   "subtitle": "The Drawing Spell",
+   "type": "Spell",
+   "pron": "flah-GRAH-tay",
+   "colors": [
+    "#980000"
+   ],
+   "bg": "#0F2116",
+   "icon": "icons/flagrate.png",
+   "shorts": [
+    "sounds/sfx_flagrate_cast_01.mp3",
+    "sounds/sfx_flagrate_cast_02.mp3",
+    "sounds/sfx_flagrate_cast_03.mp3",
+    "sounds/sfx_flagrate_cast_04.mp3",
+    "sounds/sfx_flagrate_cast_05.mp3"
+   ],
+   "long": "sounds/long_flagrate.mp3"
+  },
+  {
+   "key": "flipendo",
+   "name": "Flipendo",
+   "subtitle": "The Knockback Jinx",
+   "type": "Jinx",
+   "pron": "fli-PEN-doh",
+   "colors": [
+    "#FF1100"
+   ],
+   "bg": "#041F24",
+   "icon": "icons/flipendo.png",
+   "shorts": [
+    "sounds/sfx_flipendo_cast_01.mp3",
+    "sounds/sfx_flipendo_cast_02.mp3",
+    "sounds/sfx_flipendo_cast_03.mp3",
+    "sounds/sfx_flipendo_cast_04.mp3",
+    "sounds/sfx_flipendo_cast_05.mp3"
+   ],
+   "long": "sounds/long_flipendo.mp3"
+  },
+  {
+   "key": "fulgari",
+   "name": "Fulgari",
+   "subtitle": "The Cuff Jinx",
+   "type": "Jinx",
+   "pron": "full-GHAR-ee",
+   "colors": [
+    "#FFC864",
+    "#2141DB"
+   ],
+   "bg": "#3C2C33",
+   "icon": "icons/fulgari.png",
+   "shorts": [
+    "sounds/sfx_fulgari_cast_01.mp3",
+    "sounds/sfx_fulgari_cast_02.mp3",
+    "sounds/sfx_fulgari_cast_03.mp3",
+    "sounds/sfx_fulgari_cast_04.mp3",
+    "sounds/sfx_fulgari_cast_05.mp3"
+   ],
+   "long": "sounds/long_fulgari.mp3"
+  },
+  {
+   "key": "glacius",
+   "name": "Glacius",
+   "subtitle": "The Ice Jinx",
+   "type": "Jinx",
+   "pron": "GLAY-see-us",
+   "colors": [
+    "#53FFF1"
+   ],
+   "bg": "#031d1e",
+   "icon": "icons/glacius.png",
+   "shorts": [
+    "sounds/sfx_glacius_cast_01.mp3",
+    "sounds/sfx_glacius_cast_02.mp3",
+    "sounds/sfx_glacius_cast_03.mp3",
+    "sounds/sfx_glacius_cast_04.mp3",
+    "sounds/sfx_glacius_cast_05.mp3"
+   ],
+   "long": "sounds/long_glacius.mp3"
+  },
+  {
+   "key": "herbivicus",
+   "name": "Herbivicus",
+   "subtitle": "The Gardening Charm",
+   "type": "Charm",
+   "pron": "her-BIV-ih-kuss",
+   "colors": [
+    "#FF8000",
+    "#E2008D"
+   ],
+   "bg": "#0D271E",
+   "icon": "icons/herbivicus.png",
+   "shorts": [
+    "sounds/sfx_herbivicus_cast_01.mp3",
+    "sounds/sfx_herbivicus_cast_02.mp3",
+    "sounds/sfx_herbivicus_cast_03.mp3",
+    "sounds/sfx_herbivicus_cast_04.mp3",
+    "sounds/sfx_herbivicus_cast_05.mp3"
+   ],
+   "long": "sounds/long_herbivicus.mp3"
+  },
+  {
+   "key": "immobulus",
+   "name": "Immobulus",
+   "subtitle": "The Freezing Charm",
+   "type": "Charm",
+   "pron": "ih-MOH-byoo-luhs",
+   "colors": [
+    "#CDFFFF",
+    "#53FFF1"
+   ],
+   "bg": "#230F0C",
+   "icon": "icons/immobulus.png",
+   "shorts": [
+    "sounds/sfx_immobulus_cast_01.mp3",
+    "sounds/sfx_immobulus_cast_02.mp3",
+    "sounds/sfx_immobulus_cast_03.mp3",
+    "sounds/sfx_immobulus_cast_04.mp3",
+    "sounds/sfx_immobulus_cast_05.mp3"
+   ],
+   "long": "sounds/long_immobulus.mp3"
+  },
+  {
+   "key": "impedimenta",
+   "name": "Impedimenta",
+   "subtitle": "The Impediment Jinx",
+   "type": "Jinx",
+   "pron": "im-ped-ih-MEN-tah",
+   "colors": [
+    "#FF000D",
+    "#41FFFF"
+   ],
+   "bg": "#0c1512",
+   "icon": "icons/impedimenta.png",
+   "shorts": [
+    "sounds/sfx_impedimenta_cast_01.mp3",
+    "sounds/sfx_impedimenta_cast_02.mp3",
+    "sounds/sfx_impedimenta_cast_03.mp3",
+    "sounds/sfx_impedimenta_cast_04.mp3",
+    "sounds/sfx_impedimenta_cast_05.mp3"
+   ],
+   "long": "sounds/long_impedimenta.mp3"
+  },
+  {
+   "key": "incarcerous",
+   "name": "Incarcerous",
+   "subtitle": "The Binding Jinx",
+   "type": "Jinx",
+   "pron": "in-KAR-sur-us",
+   "colors": [
+    "#FF452D"
+   ],
+   "bg": "#02122e",
+   "icon": "icons/incarcerous.png",
+   "shorts": [
+    "sounds/sfx_incarcerous_cast_01.mp3",
+    "sounds/sfx_incarcerous_cast_02.mp3",
+    "sounds/sfx_incarcerous_cast_03.mp3",
+    "sounds/sfx_incarcerous_cast_04.mp3",
+    "sounds/sfx_incarcerous_cast_05.mp3"
+   ],
+   "long": "sounds/long_incarcerous.mp3"
+  },
+  {
+   "key": "incendio",
+   "name": "Incendio",
+   "subtitle": "The Fire-Making Spell",
+   "type": "Spell",
+   "pron": "in-SEND-dee-oh",
+   "colors": [
+    "#FF1100",
+    "#FF8000"
+   ],
+   "bg": "#0f0017",
+   "icon": "icons/incendio.png",
+   "shorts": [
+    "sounds/sfx_incendio_cast_01.mp3",
+    "sounds/sfx_incendio_cast_02.mp3",
+    "sounds/sfx_incendio_cast_03.mp3",
+    "sounds/sfx_incendio_cast_04.mp3",
+    "sounds/sfx_incendio_cast_05.mp3"
+   ],
+   "long": "sounds/long_incendio.mp3"
+  },
+  {
+   "key": "langlock",
+   "name": "Langlock",
+   "subtitle": "The Tongue-Sticking Hex",
+   "type": "Hex",
+   "pron": "LAYNG-lahk",
+   "colors": [
+    "#FF000D"
+   ],
+   "bg": "#1c1604",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_langlock_cast_01.mp3",
+    "sounds/sfx_langlock_cast_02.mp3",
+    "sounds/sfx_langlock_cast_03.mp3",
+    "sounds/sfx_langlock_cast_04.mp3",
+    "sounds/sfx_langlock_cast_05.mp3"
+   ],
+   "long": "sounds/long_langlock.mp3"
+  },
+  {
+   "key": "locomotor",
+   "name": "Locomotor",
+   "subtitle": "The Locomotion Charm",
+   "type": "Charm",
+   "pron": "LOH-koh-MOH-tor",
+   "colors": [
+    "#E2008D"
+   ],
+   "bg": "#220B0A",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_locomotor_cast_01.mp3",
+    "sounds/sfx_locomotor_cast_02.mp3",
+    "sounds/sfx_locomotor_cast_03.mp3",
+    "sounds/sfx_locomotor_cast_04.mp3",
+    "sounds/sfx_locomotor_cast_05.mp3"
+   ],
+   "long": "sounds/long_locomotor.mp3"
+  },
+  {
+   "key": "lumos",
+   "name": "Lumos",
+   "subtitle": "The Wand-Lighting Charm",
+   "type": "Charm",
+   "pron": "LOO-mos",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#020F32",
+   "icon": "icons/lumos.png",
+   "shorts": [
+    "sounds/sfx_lumos_cast_01.mp3",
+    "sounds/sfx_lumos_cast_02.mp3",
+    "sounds/sfx_lumos_cast_03.mp3",
+    "sounds/sfx_lumos_cast_04.mp3",
+    "sounds/sfx_lumos_cast_05.mp3"
+   ],
+   "long": "sounds/long_lumos.mp3"
+  },
+  {
+   "key": "lumosmaxima",
+   "name": "Lumos Maxima",
+   "subtitle": "The Wand-Lighting Charm",
+   "type": "Charm",
+   "pron": "LOO-mos MAX-ih-muh",
+   "colors": [
+    "#C88840"
+   ],
+   "bg": "#0F2326",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_lumos_maxima_cast_01.mp3",
+    "sounds/sfx_lumos_maxima_cast_02.mp3",
+    "sounds/sfx_lumos_maxima_cast_03.mp3",
+    "sounds/sfx_lumos_maxima_cast_04.mp3",
+    "sounds/sfx_lumos_maxima_cast_05.mp3"
+   ],
+   "long": "sounds/long_lumosmaxima.mp3"
+  },
+  {
+   "key": "meteolojinx",
+   "name": "Meteolojinx",
+   "subtitle": "The Weather-Modifying Charm",
+   "type": "Charm",
+   "pron": "mee-tee-OH-loh-jeencks",
+   "colors": [
+    "#FF3700",
+    "#221DFF"
+   ],
+   "bg": "#151718",
+   "icon": "icons/meteolojinx.png",
+   "shorts": [
+    "sounds/sfx_meteolojinx_cast_01.mp3",
+    "sounds/sfx_meteolojinx_cast_02.mp3",
+    "sounds/sfx_meteolojinx_cast_03.mp3",
+    "sounds/sfx_meteolojinx_cast_04.mp3",
+    "sounds/sfx_meteolojinx_cast_05.mp3"
+   ],
+   "long": "sounds/long_meteolojinx.mp3"
+  },
+  {
+   "key": "nox",
+   "name": "Nox",
+   "subtitle": "The Wand Light Counter-Charm",
+   "type": "Charm",
+   "pron": "NOCKS",
+   "colors": [],
+   "bg": "#11151C",
+   "icon": "icons/nox.png",
+   "shorts": [
+    "sounds/sfx_nox_cast_01.mp3",
+    "sounds/sfx_nox_cast_02.mp3",
+    "sounds/sfx_nox_cast_03.mp3",
+    "sounds/sfx_nox_cast_04.mp3",
+    "sounds/sfx_nox_cast_05.mp3"
+   ],
+   "long": "sounds/long_nox.mp3"
+  },
+  {
+   "key": "orchideous",
+   "name": "Orchideous",
+   "subtitle": "The Bouquet Spell",
+   "type": "Spell",
+   "pron": "or-KID-ee-us",
+   "colors": [
+    "#FF8000",
+    "#FF0000",
+    "#FF53C1"
+   ],
+   "bg": "#1B1719",
+   "icon": "icons/orchideous.png",
+   "shorts": [
+    "sounds/sfx_orchideous_cast_01.mp3",
+    "sounds/sfx_orchideous_cast_02.mp3",
+    "sounds/sfx_orchideous_cast_03.mp3",
+    "sounds/sfx_orchideous_cast_04.mp3",
+    "sounds/sfx_orchideous_cast_05.mp3"
+   ],
+   "long": "sounds/long_orchideous.mp3"
+  },
+  {
+   "key": "pestisincendium",
+   "name": "Pestis Incendium",
+   "subtitle": "The Fiendfyre Curse",
+   "type": "Curse",
+   "pron": "PESS-tis in-SEN-dee-um",
+   "colors": [
+    "#FF1100"
+   ],
+   "bg": "#020101",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_pestis_incendium_cast_01.mp3",
+    "sounds/sfx_pestis_incendium_cast_02.mp3",
+    "sounds/sfx_pestis_incendium_cast_03.mp3",
+    "sounds/sfx_pestis_incendium_cast_04.mp3",
+    "sounds/sfx_pestis_incendium_cast_05.mp3"
+   ],
+   "long": "sounds/long_pestisincendium.mp3"
+  },
+  {
+   "key": "petrificustotalus",
+   "name": "Petrificus Totalus",
+   "subtitle": "The Body-Bind Curse",
+   "type": "Curse",
+   "pron": "pe-TRI-fi-kus to-TAH-lus",
+   "colors": [
+    "#2141DB"
+   ],
+   "bg": "#03140F",
+   "icon": "icons/petrificus_totalus.png",
+   "shorts": [
+    "sounds/sfx_petrificus_totalus_cast_01.mp3",
+    "sounds/sfx_petrificus_totalus_cast_02.mp3",
+    "sounds/sfx_petrificus_totalus_cast_03.mp3",
+    "sounds/sfx_petrificus_totalus_cast_04.mp3",
+    "sounds/sfx_petrificus_totalus_cast_05.mp3"
+   ],
+   "long": "sounds/long_petrificustotalus.mp3"
+  },
+  {
+   "key": "piertotumlocomotor",
+   "name": "Piertotum Locomotor",
+   "subtitle": "The Animation Charm",
+   "type": "Charm",
+   "pron": "pee-eer-TOH-tuhm loh-kuh-MOH-tor",
+   "colors": [
+    "#53FFF1",
+    "#CDFFFF"
+   ],
+   "bg": "#151B1B",
+   "icon": "icons/piertotum_locomotor.png",
+   "shorts": [
+    "sounds/sfx_piertotum_locomotor_cast_01.mp3",
+    "sounds/sfx_piertotum_locomotor_cast_02.mp3",
+    "sounds/sfx_piertotum_locomotor_cast_03.mp3",
+    "sounds/sfx_piertotum_locomotor_cast_04.mp3",
+    "sounds/sfx_piertotum_locomotor_cast_05.mp3"
+   ],
+   "long": "sounds/long_piertotumlocomotor.mp3"
+  },
+  {
+   "key": "protego",
+   "name": "Protego",
+   "subtitle": "The Shield Charm",
+   "type": "Charm",
+   "pron": "proh-TAY-goh",
+   "colors": [
+    "#2141DB",
+    "#CDFFFF"
+   ],
+   "bg": "#1A0628",
+   "icon": "icons/protego.png",
+   "shorts": [
+    "sounds/sfx_protego_cast_01.mp3",
+    "sounds/sfx_protego_cast_02.mp3",
+    "sounds/sfx_protego_cast_03.mp3",
+    "sounds/sfx_protego_cast_04.mp3",
+    "sounds/sfx_protego_cast_05.mp3"
+   ],
+   "long": "sounds/long_protego.mp3"
+  },
+  {
+   "key": "quietus",
+   "name": "Quietus",
+   "subtitle": "The Quieting Charm",
+   "type": "Charm",
+   "pron": "KWIY-uh-tus",
+   "colors": [
+    "#FFC864",
+    "#407338"
+   ],
+   "bg": "#3e232b",
+   "icon": "icons/quietus.png",
+   "shorts": [
+    "sounds/sfx_quietus_cast_01.mp3",
+    "sounds/sfx_quietus_cast_02.mp3",
+    "sounds/sfx_quietus_cast_03.mp3",
+    "sounds/sfx_quietus_cast_04.mp3",
+    "sounds/sfx_quietus_cast_05.mp3"
+   ],
+   "long": "sounds/long_quietus.mp3"
+  },
+  {
+   "key": "reducto",
+   "name": "Reducto",
+   "subtitle": "The Reductor Curse",
+   "type": "Charm",
+   "pron": "reh-DUCK-toe",
+   "colors": [
+    "#2141DB"
+   ],
+   "bg": "#080F26",
+   "icon": "icons/reducto.png",
+   "shorts": [
+    "sounds/sfx_reducto_cast_01.mp3",
+    "sounds/sfx_reducto_cast_02.mp3",
+    "sounds/sfx_reducto_cast_03.mp3",
+    "sounds/sfx_reducto_cast_04.mp3",
+    "sounds/sfx_reducto_cast_05.mp3"
+   ],
+   "long": "sounds/long_reducto.mp3"
+  },
+  {
+   "key": "reparo",
+   "name": "Reparo",
+   "subtitle": "The Mending Charm",
+   "type": "Charm",
+   "pron": "reh-PEAR-ow",
+   "colors": [
+    "#41FFFF"
+   ],
+   "bg": "#1A1412",
+   "icon": "icons/reparo.png",
+   "shorts": [
+    "sounds/sfx_reparo_cast_01.mp3",
+    "sounds/sfx_reparo_cast_02.mp3",
+    "sounds/sfx_reparo_cast_03.mp3",
+    "sounds/sfx_reparo_cast_04.mp3",
+    "sounds/sfx_reparo_cast_05.mp3"
+   ],
+   "long": "sounds/long_reparo.mp3"
+  },
+  {
+   "key": "rictusempra",
+   "name": "Rictusempra",
+   "subtitle": "The Tickling Charm",
+   "type": "Charm",
+   "pron": "rik-tuh-SEM-pra",
+   "colors": [
+    "#FF000D"
+   ],
+   "bg": "#210d28",
+   "icon": "icons/rictusempra.png",
+   "shorts": [
+    "sounds/sfx_rictusempra_cast_01.mp3",
+    "sounds/sfx_rictusempra_cast_02.mp3",
+    "sounds/sfx_rictusempra_cast_03.mp3",
+    "sounds/sfx_rictusempra_cast_04.mp3",
+    "sounds/sfx_rictusempra_cast_05.mp3"
+   ],
+   "long": "sounds/long_rictusempra.mp3"
+  },
+  {
+   "key": "riddikulus",
+   "name": "Riddikulus",
+   "subtitle": "The Boggart-Banishing Charm",
+   "type": "Charm",
+   "pron": "rih-DIH-KUL-lus",
+   "colors": [
+    "#6E006E",
+    "#E2008D",
+    "#705922"
+   ],
+   "bg": "#201605",
+   "icon": "icons/riddikulus.png",
+   "shorts": [
+    "sounds/sfx_riddikulus_cast_01.mp3",
+    "sounds/sfx_riddikulus_cast_02.mp3",
+    "sounds/sfx_riddikulus_cast_03.mp3",
+    "sounds/sfx_riddikulus_cast_04.mp3",
+    "sounds/sfx_riddikulus_cast_05.mp3"
+   ],
+   "long": "sounds/long_riddikulus.mp3"
+  },
+  {
+   "key": "salviohexia",
+   "name": "Salvio Hexia",
+   "subtitle": "The Hex-Repelling Charm",
+   "type": "Charm",
+   "pron": "SAL-vee-oh HECK-see-ah",
+   "colors": [
+    "#FF000D",
+    "#FFC864"
+   ],
+   "bg": "#200C0B",
+   "icon": "icons/salvio_hexia.png",
+   "shorts": [
+    "sounds/sfx_salvio_hexia_cast_01.mp3",
+    "sounds/sfx_salvio_hexia_cast_02.mp3",
+    "sounds/sfx_salvio_hexia_cast_03.mp3",
+    "sounds/sfx_salvio_hexia_cast_04.mp3",
+    "sounds/sfx_salvio_hexia_cast_05.mp3"
+   ],
+   "long": "sounds/long_salviohexia.mp3"
+  },
+  {
+   "key": "scourgify",
+   "name": "Scourgify",
+   "subtitle": "The Scouring Charm",
+   "type": "Charm",
+   "pron": "SKUR-ji-fy",
+   "colors": [],
+   "bg": "#18140E",
+   "icon": "icons/scourgify.png",
+   "shorts": [
+    "sounds/sfx_scourgify_cast_01.mp3",
+    "sounds/sfx_scourgify_cast_02.mp3",
+    "sounds/sfx_scourgify_cast_03.mp3",
+    "sounds/sfx_scourgify_cast_04.mp3",
+    "sounds/sfx_scourgify_cast_05.mp3"
+   ],
+   "long": "sounds/long_scourgify.mp3"
+  },
+  {
+   "key": "silencio",
+   "name": "Silencio",
+   "subtitle": "The Silencing Charm",
+   "type": "Charm",
+   "pron": "si-LEN-see-oh",
+   "colors": [
+    "#53FFF1",
+    "#CDFFFF"
+   ],
+   "bg": "#172a23",
+   "icon": "icons/silencio.png",
+   "shorts": [
+    "sounds/sfx_silencio_cast_01.mp3",
+    "sounds/sfx_silencio_cast_02.mp3",
+    "sounds/sfx_silencio_cast_03.mp3",
+    "sounds/sfx_silencio_cast_04.mp3",
+    "sounds/sfx_silencio_cast_05.mp3"
+   ],
+   "long": "sounds/long_silencio.mp3"
+  },
+  {
+   "key": "sonorus",
+   "name": "Sonorus",
+   "subtitle": "The Amplifying Charm",
+   "type": "Charm",
+   "pron": "sohn-OAR-us",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#0a1411",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_sonorus_cast_01.mp3",
+    "sounds/sfx_sonorus_cast_02.mp3",
+    "sounds/sfx_sonorus_cast_03.mp3",
+    "sounds/sfx_sonorus_cast_04.mp3",
+    "sounds/sfx_sonorus_cast_05.mp3"
+   ],
+   "long": "sounds/long_sonorus.mp3"
+  },
+  {
+   "key": "stupefy",
+   "name": "Stupefy",
+   "subtitle": "The Stunning Spell",
+   "type": "Spell",
+   "pron": "STOO-puh-fy",
+   "colors": [
+    "#FF0011",
+    "#FFC864"
+   ],
+   "bg": "#160108",
+   "icon": "icons/stupefy.png",
+   "shorts": [
+    "sounds/sfx_stupefy_cast_01.mp3",
+    "sounds/sfx_stupefy_cast_02.mp3",
+    "sounds/sfx_stupefy_cast_03.mp3",
+    "sounds/sfx_stupefy_cast_04.mp3",
+    "sounds/sfx_stupefy_cast_05.mp3"
+   ],
+   "long": "sounds/long_stupefy.mp3"
+  },
+  {
+   "key": "thecheeringcharm",
+   "name": "The Cheering Charm",
+   "subtitle": "",
+   "type": "Charm",
+   "pron": "",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#29120e",
+   "icon": "icons/the_cheering_charm.png",
+   "shorts": [
+    "sounds/sfx_the_cheering_charm_cast_01.mp3",
+    "sounds/sfx_the_cheering_charm_cast_02.mp3",
+    "sounds/sfx_the_cheering_charm_cast_03.mp3",
+    "sounds/sfx_the_cheering_charm_cast_04.mp3",
+    "sounds/sfx_the_cheering_charm_cast_05.mp3"
+   ],
+   "long": "sounds/long_thecheeringcharm.mp3"
+  },
+  {
+   "key": "theforcespell",
+   "name": "The Force Spell",
+   "subtitle": "",
+   "type": "Spell",
+   "pron": "",
+   "colors": [
+    "#2141DB"
+   ],
+   "bg": "#0C1610",
+   "icon": "icons/the_force_spell.png",
+   "shorts": [
+    "sounds/sfx_the_force_spell_cast_01.mp3",
+    "sounds/sfx_the_force_spell_cast_02.mp3",
+    "sounds/sfx_the_force_spell_cast_03.mp3",
+    "sounds/sfx_the_force_spell_cast_04.mp3",
+    "sounds/sfx_the_force_spell_cast_05.mp3"
+   ],
+   "long": "sounds/long_theforcespell.mp3"
+  },
+  {
+   "key": "thepepperbreathhex",
+   "name": "The Pepper-Breath Hex",
+   "subtitle": "",
+   "type": "Hex",
+   "pron": "",
+   "colors": [
+    "#980000"
+   ],
+   "bg": "#0f0f10",
+   "icon": null,
+   "shorts": [
+    "sounds/sfx_the_pepper_breath_hex_cast_01.mp3",
+    "sounds/sfx_the_pepper_breath_hex_cast_02.mp3",
+    "sounds/sfx_the_pepper_breath_hex_cast_03.mp3",
+    "sounds/sfx_the_pepper_breath_hex_cast_04.mp3",
+    "sounds/sfx_the_pepper_breath_hex_cast_05.mp3"
+   ],
+   "long": "sounds/long_thepepperbreathhex.mp3"
+  },
+  {
+   "key": "thesleepingcharm",
+   "name": "The Sleeping Charm",
+   "subtitle": "",
+   "type": "Charm",
+   "pron": "",
+   "colors": [
+    "#E2008D"
+   ],
+   "bg": "#0b040d",
+   "icon": "icons/the_sleeping_charm.png",
+   "shorts": [
+    "sounds/sfx_the_sleeping_charm_cast_01.mp3",
+    "sounds/sfx_the_sleeping_charm_cast_02.mp3",
+    "sounds/sfx_the_sleeping_charm_cast_03.mp3",
+    "sounds/sfx_the_sleeping_charm_cast_04.mp3",
+    "sounds/sfx_the_sleeping_charm_cast_05.mp3"
+   ],
+   "long": "sounds/long_thesleepingcharm.mp3"
+  },
+  {
+   "key": "ventus",
+   "name": "Ventus",
+   "subtitle": "The Windy Spell",
+   "type": "Spell",
+   "pron": "VEN-toos",
+   "colors": [
+    "#FF8000"
+   ],
+   "bg": "#1E2326",
+   "icon": "icons/ventus.png",
+   "shorts": [
+    "sounds/sfx_ventus_cast_01.mp3",
+    "sounds/sfx_ventus_cast_02.mp3",
+    "sounds/sfx_ventus_cast_03.mp3",
+    "sounds/sfx_ventus_cast_04.mp3",
+    "sounds/sfx_ventus_cast_05.mp3"
+   ],
+   "long": "sounds/long_ventus.mp3"
+  },
+  {
+   "key": "verdimillious",
+   "name": "Verdimillious",
+   "subtitle": "The Green Sparks Spell",
+   "type": "Spell",
+   "pron": "ver-dih-MILL-ee-us",
+   "colors": [
+    "#37FF3B"
+   ],
+   "bg": "#1B1A1D",
+   "icon": "icons/verdimillious.png",
+   "shorts": [
+    "sounds/sfx_verdimillious_cast_01.mp3",
+    "sounds/sfx_verdimillious_cast_02.mp3",
+    "sounds/sfx_verdimillious_cast_03.mp3",
+    "sounds/sfx_verdimillious_cast_04.mp3",
+    "sounds/sfx_verdimillious_cast_05.mp3"
+   ],
+   "long": "sounds/long_verdimillious.mp3"
+  },
+  {
+   "key": "wingardiumleviosa",
+   "name": "Wingardium Leviosa",
+   "subtitle": "The Levitation Charm",
+   "type": "Charm",
+   "pron": "ween-GAR-dee-uhm leh-vee-OH-sah",
+   "colors": [
+    "#FFC864"
+   ],
+   "bg": "#0D0D09",
+   "icon": "icons/wingardium_leviosa.png",
+   "shorts": [
+    "sounds/sfx_wingardium_leviosa_cast_01.mp3",
+    "sounds/sfx_wingardium_leviosa_cast_02.mp3",
+    "sounds/sfx_wingardium_leviosa_cast_03.mp3",
+    "sounds/sfx_wingardium_leviosa_cast_04.mp3",
+    "sounds/sfx_wingardium_leviosa_cast_05.mp3"
+   ],
+   "long": "sounds/long_wingardiumleviosa.mp3"
+  }
+ ]
+}
