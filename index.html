@@ -32,18 +32,15 @@ h1{margin:0;font-size:30px;letter-spacing:.14em;color:var(--gold);text-shadow:0 
 footer{text-align:center;color:rgba(242,234,212,.35);font-size:11px;margin-top:22px;letter-spacing:.08em}
 
 
-#wash{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s ease}
+#wash{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s ease;overflow:hidden}
 #wash.on{opacity:1}
-#wash i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;filter:blur(80px);opacity:.45;mix-blend-mode:screen}
-#wash i:nth-child(1){top:-25vmax;left:-15vmax;animation:drA 9s ease-in-out infinite alternate}
-#wash i:nth-child(2){top:20vmax;right:-25vmax;animation:drB 11s ease-in-out infinite alternate}
-#wash i:nth-child(3){bottom:-30vmax;left:10vmax;animation:drC 13s ease-in-out infinite alternate}
-@keyframes drA{from{transform:translate(0,0) scale(1)}to{transform:translate(18vw,12vh) scale(1.35)}}
-@keyframes drB{from{transform:translate(0,0) scale(1.2)}to{transform:translate(-15vw,14vh) scale(.9)}}
-@keyframes drC{from{transform:translate(0,0) scale(1.1)}to{transform:translate(12vw,-14vh) scale(1.3)}}
+#wash .flow{position:absolute;inset:-40%;background-size:280% 280%;opacity:.4;filter:blur(50px);animation:flowmove 7s linear infinite}
+#wash .blob{position:absolute;width:85vmax;height:85vmax;filter:blur(90px);opacity:.35;mix-blend-mode:screen;animation:blobmove 8s ease-in-out infinite alternate}
+@keyframes flowmove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes blobmove{0%{transform:translate(-12%,-18%) scale(1);border-radius:50% 50% 50% 50%}33%{transform:translate(16%,6%) scale(1.25);border-radius:42% 58% 55% 45%}66%{transform:translate(-4%,14%) scale(1.1);border-radius:58% 42% 44% 56%}100%{transform:translate(10%,-8%) scale(1.3);border-radius:46% 54% 60% 40%}}
 .wrap{position:relative;z-index:1}
 </style></head><body>
-<div id="wash"><i></i><i></i><i></i></div>
+<div id="wash"><div class="flow" id="wflow"></div><div class="blob" id="wblob"></div></div>
 <div class="wrap">
 <header><h1>SFX GRIMOIRE</h1><div class="sub">Spell sounds &middot; short &amp; extended</div></header>
 <input id="search" placeholder="search spells…" autocomplete="off">
@@ -54,10 +51,12 @@ footer{text-align:center;color:rgba(242,234,212,.35);font-size:11px;margin-top:2
 <script>
 let SPELLS=[],A=null,ABTN=null,ASHORT=null,IDX=0;
 const $=s=>document.querySelector(s);
-const W=$('#wash'),WB=W.querySelectorAll('i');let WT=null;
+const W=$('#wash');let WT=null;
+const FADE=c=>{c=c.trim();if(c.length===4)c='#'+c[1]+c[1]+c[2]+c[2]+c[3]+c[3];return c+'59'};
 function wash(s){const cs=(s.colors&&s.colors.length?s.colors:['#d4af37']);
-  const c=[cs[0],cs[1]||cs[0],cs[2]||cs[cs.length-1]];
-  WB.forEach((b,i)=>b.style.background=c[i]);
+  const seq=cs.concat([cs[0]]);
+  $('#wflow').style.background='linear-gradient(120deg,'+seq.map(FADE).join(',')+')';
+  $('#wblob').style.background=FADE(cs[1]||cs[0]);
   W.classList.add('on');clearTimeout(WT);WT=setTimeout(()=>W.classList.remove('on'),9000);}
 
 async function init(){
