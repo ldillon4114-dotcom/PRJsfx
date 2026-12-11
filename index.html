@@ -30,7 +30,20 @@ h1{margin:0;font-size:30px;letter-spacing:.14em;color:var(--gold);text-shadow:0 
 .pb small{display:block;font-size:9px;opacity:.75;letter-spacing:.1em}
 .empty{text-align:center;color:rgba(242,234,212,.4);padding:30px 0;font-style:italic}
 footer{text-align:center;color:rgba(242,234,212,.35);font-size:11px;margin-top:22px;letter-spacing:.08em}
+
+
+#wash{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s ease}
+#wash.on{opacity:1}
+#wash i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;filter:blur(80px);opacity:.45;mix-blend-mode:screen}
+#wash i:nth-child(1){top:-25vmax;left:-15vmax;animation:drA 9s ease-in-out infinite alternate}
+#wash i:nth-child(2){top:20vmax;right:-25vmax;animation:drB 11s ease-in-out infinite alternate}
+#wash i:nth-child(3){bottom:-30vmax;left:10vmax;animation:drC 13s ease-in-out infinite alternate}
+@keyframes drA{from{transform:translate(0,0) scale(1)}to{transform:translate(18vw,12vh) scale(1.35)}}
+@keyframes drB{from{transform:translate(0,0) scale(1.2)}to{transform:translate(-15vw,14vh) scale(.9)}}
+@keyframes drC{from{transform:translate(0,0) scale(1.1)}to{transform:translate(12vw,-14vh) scale(1.3)}}
+.wrap{position:relative;z-index:1}
 </style></head><body>
+<div id="wash"><i></i><i></i><i></i></div>
 <div class="wrap">
 <header><h1>SFX GRIMOIRE</h1><div class="sub">Spell sounds &middot; short &amp; extended</div></header>
 <input id="search" placeholder="search spells…" autocomplete="off">
@@ -41,6 +54,12 @@ footer{text-align:center;color:rgba(242,234,212,.35);font-size:11px;margin-top:2
 <script>
 let SPELLS=[],A=null,ABTN=null,ASHORT=null,IDX=0;
 const $=s=>document.querySelector(s);
+const W=$('#wash'),WB=W.querySelectorAll('i');let WT=null;
+function wash(s){const cs=(s.colors&&s.colors.length?s.colors:['#d4af37']);
+  const c=[cs[0],cs[1]||cs[0],cs[2]||cs[cs.length-1]];
+  WB.forEach((b,i)=>b.style.background=c[i]);
+  W.classList.add('on');clearTimeout(WT);WT=setTimeout(()=>W.classList.remove('on'),9000);}
+
 async function init(){
   SPELLS=(await (await fetch('spells.json')).json()).spells;
   render('');
@@ -62,15 +81,17 @@ function render(q){
     sb.dataset.i=0;
     if(s.shorts.length) sb.onclick=()=>{ stop(); if(ABTN===sb){return;} IDX=(+sb.dataset.i);
       A=new Audio(s.shorts[IDX]); ABTN=sb; ASHORT=sb;
+      wash(s);
       A.play().then(()=>{sb.classList.add('playing');}).catch(()=>{});
-      A.onended=()=>{sb.classList.remove('playing');};
+      A.onended=()=>{sb.classList.remove('playing');W.classList.remove('on');};
       IDX=(IDX+1)%s.shorts.length; sb.dataset.i=IDX;
       sb.querySelector('small').textContent=String(IDX+1).padStart(2,'0')+' / '+String(s.shorts.length).padStart(2,'0');
     };
     if(s.long){ const lb=d.querySelector('[data-t="long"]');
       lb.onclick=()=>{ stop(); A=new Audio(s.long); ABTN=lb;
+        wash(s);
         A.play().then(()=>{lb.classList.add('playing');}).catch(()=>{});
-        A.onended=()=>{lb.classList.remove('playing');};
+        A.onended=()=>{lb.classList.remove('playing');W.classList.remove('on');};
       };
     }
     L.appendChild(d);
