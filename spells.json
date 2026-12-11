@@ -19,7 +19,11 @@
     "sounds/sfx_aberto_cast_04.mp3",
     "sounds/sfx_aberto_cast_05.mp3"
    ],
-   "long": "sounds/long_aberto.mp3"
+   "long": "sounds/long_aberto.mp3",
+   "ledcolors": [
+    "#00797C",
+    "#CDFFFF"
+   ]
   },
   {
    "key": "accio",
@@ -40,7 +44,12 @@
     "sounds/sfx_accio_cast_04.mp3",
     "sounds/sfx_accio_cast_05.mp3"
    ],
-   "long": "sounds/long_accio.mp3"
+   "long": "sounds/long_accio.mp3",
+   "ledcolors": [
+    "#C88840",
+    "#E4B140",
+    "#41FFFF"
+   ]
   },
   {
    "key": "aguamenti",
@@ -62,7 +71,12 @@
     "sounds/sfx_aguamenti_cast_04.mp3",
     "sounds/sfx_aguamenti_cast_05.mp3"
    ],
-   "long": "sounds/long_aguamenti.mp3"
+   "long": "sounds/long_aguamenti.mp3",
+   "ledcolors": [
+    "#2D00B8",
+    "#9000B8",
+    "#415CEA"
+   ]
   },
   {
    "key": "alohomora",
@@ -82,7 +96,12 @@
     "sounds/sfx_alohomora_cast_04.mp3",
     "sounds/sfx_alohomora_cast_05.mp3"
    ],
-   "long": "sounds/long_alohomora.mp3"
+   "long": "sounds/long_alohomora.mp3",
+   "ledcolors": [
+    "#53FFF1",
+    "#00797C",
+    "#FFB04A"
+   ]
   },
   {
    "key": "apparevestigium",
@@ -102,7 +121,13 @@
     "sounds/sfx_appare_vestigium_cast_04.mp3",
     "sounds/sfx_appare_vestigium_cast_05.mp3"
    ],
-   "long": "sounds/long_apparevestigium.mp3"
+   "long": "sounds/long_apparevestigium.mp3",
+   "ledcolors": [
+    "#FFB600",
+    "#FF8000",
+    "#FF5A00",
+    "#FDE355"
+   ]
   },
   {
    "key": "araniaexumai",
@@ -122,7 +147,11 @@
     "sounds/sfx_arania_exumai_cast_04.mp3",
     "sounds/sfx_arania_exumai_cast_05.mp3"
    ],
-   "long": "sounds/long_araniaexumai.mp3"
+   "long": "sounds/long_araniaexumai.mp3",
+   "ledcolors": [
+    "#53FFF1",
+    "#00797C"
+   ]
   },
   {
    "key": "ascendio",
@@ -142,7 +171,13 @@
     "sounds/sfx_ascendio_cast_04.mp3",
     "sounds/sfx_ascendio_cast_05.mp3"
    ],
-   "long": "sounds/long_ascendio.mp3"
+   "long": "sounds/long_ascendio.mp3",
+   "ledcolors": [
+    "#FFB600",
+    "#FF8000",
+    "#291100",
+    "#FFB04A"
+   ]
   },
   {
    "key": "bombarda",
@@ -163,7 +198,13 @@
     "sounds/sfx_bombarda_cast_04.mp3",
     "sounds/sfx_bombarda_cast_05.mp3"
    ],
-   "long": "sounds/long_bombarda.mp3"
+   "long": "sounds/long_bombarda.mp3",
+   "ledcolors": [
+    "#980000",
+    "#FF1100",
+    "#E51A00",
+    "#FF8000"
+   ]
   },
   {
    "key": "brachiabindo",
@@ -184,7 +225,17 @@
     "sounds/sfx_brachiabindo_cast_04.mp3",
     "sounds/sfx_brachiabindo_cast_05.mp3"
    ],
-   "long": "sounds/long_brachiabindo.mp3"
+   "long": "sounds/long_brachiabindo.mp3",
+   "ledcolors": [
+    "#407338",
+    "#705922",
+    "#FFB600",
+    "#FF8000",
+    "#FFC864",
+    "#FFD36A",
+    "#FFB04A",
+    "#291100"
+   ]
   },
   {
    "key": "cantis",
@@ -204,7 +255,11 @@
     "sounds/sfx_cantis_cast_04.mp3",
     "sounds/sfx_cantis_cast_05.mp3"
    ],
-   "long": "sounds/long_cantis.mp3"
+   "long": "sounds/long_cantis.mp3",
+   "ledcolors": [
+    "#E2008D",
+    "#0F000A"
+   ]
   },
   {
    "key": "colloportus",
@@ -225,14 +280,18 @@
     "sounds/sfx_colloportus_cast_04.mp3",
     "sounds/sfx_colloportus_cast_05.mp3"
    ],
-   "long": "sounds/long_colloportus.mp3"
+   "long": "sounds/long_colloportus.mp3",
+   "ledcolors": [
+    "#CDFFFF",
+    "#00797C"
+   ]
   },
   {
    "key": "colloshoo",
    "name": "Colloshoo",
    "subtitle": "The Stickfast Jinx",
    "type": "Jinx",
-   "pron": "kawl-OH—shoo",
+   "pron": "kawl-OH\u2014shoo",
    "colors": [
     "#FF000D",
     "#705922",
@@ -247,7 +306,14 @@
     "sounds/sfx_colloshoo_cast_04.mp3",
     "sounds/sfx_colloshoo_cast_05.mp3"
    ],
-   "long": "sounds/long_colloshoo.mp3"
+   "long": "sounds/long_colloshoo.mp3",
+   "ledcolors": [
+    "#FF002B",
+    "#FF000D",
+    "#705922",
+    "#407338",
+    "#FF0484"
+   ]
   },
   {
    "key": "colovaria",
@@ -269,7 +335,13 @@
     "sounds/sfx_colovaria_cast_04.mp3",
     "sounds/sfx_colovaria_cast_05.mp3"
    ],
-   "long": "sounds/long_colovaria.mp3"
+   "long": "sounds/long_colovaria.mp3",
+   "ledcolors": [
+    "#53FFF1",
+    "#FF1100",
+    "#FF000D",
+    "#E2008D"
+   ]
   },
   {
    "key": "confringo",
@@ -290,7 +362,14 @@
     "sounds/sfx_confringo_cast_04.mp3",
     "sounds/sfx_confringo_cast_05.mp3"
    ],
-   "long": "sounds/long_confringo.mp3"
+   "long": "sounds/long_confringo.mp3",
+   "ledcolors": [
+    "#980000",
+    "#FFC864",
+    "#FFD36A",
+    "#E51A00",
+    "#FF1100"
+   ]
   },
   {
    "key": "confundo",
@@ -311,7 +390,14 @@
     "sounds/sfx_confundo_cast_04.mp3",
     "sounds/sfx_confundo_cast_05.mp3"
    ],
-   "long": "sounds/long_confundo.mp3"
+   "long": "sounds/long_confundo.mp3",
+   "ledcolors": [
+    "#FF6E45",
+    "#FF452D",
+    "#FF000D",
+    "#E2008D",
+    "#FF002B"
+   ]
   },
   {
    "key": "depulso",
@@ -332,7 +418,12 @@
     "sounds/sfx_depulso_cast_04.mp3",
     "sounds/sfx_depulso_cast_05.mp3"
    ],
-   "long": "sounds/long_depulso.mp3"
+   "long": "sounds/long_depulso.mp3",
+   "ledcolors": [
+    "#C88840",
+    "#E4B140",
+    "#E2008D"
+   ]
   },
   {
    "key": "descendo",
@@ -352,7 +443,14 @@
     "sounds/sfx_descendo_cast_04.mp3",
     "sounds/sfx_descendo_cast_05.mp3"
    ],
-   "long": "sounds/long_descendo.mp3"
+   "long": "sounds/long_descendo.mp3",
+   "ledcolors": [
+    "#C88840",
+    "#E4B140",
+    "#FFC864",
+    "#845B25",
+    "#FFB04A"
+   ]
   },
   {
    "key": "evanesco",
@@ -372,7 +470,13 @@
     "sounds/sfx_evanesco_cast_04.mp3",
     "sounds/sfx_evanesco_cast_05.mp3"
    ],
-   "long": "sounds/long_evanesco.mp3"
+   "long": "sounds/long_evanesco.mp3",
+   "ledcolors": [
+    "#FFC864",
+    "#FFD36A",
+    "#FFB04A",
+    "#845B25"
+   ]
   },
   {
    "key": "evertestatum",
@@ -392,7 +496,12 @@
     "sounds/sfx_everte_statum_cast_04.mp3",
     "sounds/sfx_everte_statum_cast_05.mp3"
    ],
-   "long": "sounds/long_evertestatum.mp3"
+   "long": "sounds/long_evertestatum.mp3",
+   "ledcolors": [
+    "#FF6E45",
+    "#FF452D",
+    "#FF000D"
+   ]
   },
   {
    "key": "expectopatronum",
@@ -414,7 +523,17 @@
     "sounds/sfx_expecto_patronum_cast_04.mp3",
     "sounds/sfx_expecto_patronum_cast_05.mp3"
    ],
-   "long": "sounds/long_expectopatronum.mp3"
+   "long": "sounds/long_expectopatronum.mp3",
+   "ledcolors": [
+    "#24C86C",
+    "#24FF64",
+    "#0015B2",
+    "#FFFC63",
+    "#FFD36A",
+    "#53FFF1",
+    "#415CEA",
+    "#FEFEFF"
+   ]
   },
   {
    "key": "expelliarmus",
@@ -434,7 +553,10 @@
     "sounds/sfx_expelliarmus_cast_04.mp3",
     "sounds/sfx_expelliarmus_cast_05.mp3"
    ],
-   "long": "sounds/long_expelliarmus.mp3"
+   "long": "sounds/long_expelliarmus.mp3",
+   "ledcolors": [
+    "#980000"
+   ]
   },
   {
    "key": "expulso",
@@ -454,7 +576,17 @@
     "sounds/sfx_expulso_cast_04.mp3",
     "sounds/sfx_expulso_cast_05.mp3"
    ],
-   "long": "sounds/long_expulso.mp3"
+   "long": "sounds/long_expulso.mp3",
+   "ledcolors": [
+    "#0C180B",
+    "#202010",
+    "#FFD36A",
+    "#FFC864",
+    "#FFB600",
+    "#FF8000",
+    "#C88840",
+    "#FFB04A"
+   ]
   },
   {
    "key": "finestra",
@@ -474,7 +606,17 @@
     "sounds/sfx_finestra_cast_04.mp3",
     "sounds/sfx_finestra_cast_05.mp3"
    ],
-   "long": "sounds/long_finestra.mp3"
+   "long": "sounds/long_finestra.mp3",
+   "ledcolors": [
+    "#0C180B",
+    "#202010",
+    "#FFC864",
+    "#FFD36A",
+    "#FFB04A",
+    "#BC8238",
+    "#845B25",
+    "#573D1B"
+   ]
   },
   {
    "key": "finite",
@@ -495,7 +637,13 @@
     "sounds/sfx_finite_cast_04.mp3",
     "sounds/sfx_finite_cast_05.mp3"
    ],
-   "long": "sounds/long_finite.mp3"
+   "long": "sounds/long_finite.mp3",
+   "ledcolors": [
+    "#1541DB",
+    "#2141DB",
+    "#E2008D",
+    "#FF53C1"
+   ]
   },
   {
    "key": "flagrate",
@@ -515,7 +663,11 @@
     "sounds/sfx_flagrate_cast_04.mp3",
     "sounds/sfx_flagrate_cast_05.mp3"
    ],
-   "long": "sounds/long_flagrate.mp3"
+   "long": "sounds/long_flagrate.mp3",
+   "ledcolors": [
+    "#980000",
+    "#FF0000"
+   ]
   },
   {
    "key": "flipendo",
@@ -535,7 +687,11 @@
     "sounds/sfx_flipendo_cast_04.mp3",
     "sounds/sfx_flipendo_cast_05.mp3"
    ],
-   "long": "sounds/long_flipendo.mp3"
+   "long": "sounds/long_flipendo.mp3",
+   "ledcolors": [
+    "#FF1100",
+    "#E51A00"
+   ]
   },
   {
    "key": "fulgari",
@@ -556,7 +712,14 @@
     "sounds/sfx_fulgari_cast_04.mp3",
     "sounds/sfx_fulgari_cast_05.mp3"
    ],
-   "long": "sounds/long_fulgari.mp3"
+   "long": "sounds/long_fulgari.mp3",
+   "ledcolors": [
+    "#1541DB",
+    "#2141DB",
+    "#FFC864",
+    "#FFD36A",
+    "#FFB04A"
+   ]
   },
   {
    "key": "glacius",
@@ -576,7 +739,11 @@
     "sounds/sfx_glacius_cast_04.mp3",
     "sounds/sfx_glacius_cast_05.mp3"
    ],
-   "long": "sounds/long_glacius.mp3"
+   "long": "sounds/long_glacius.mp3",
+   "ledcolors": [
+    "#53FFF1",
+    "#41FFFF"
+   ]
   },
   {
    "key": "herbivicus",
@@ -597,7 +764,12 @@
     "sounds/sfx_herbivicus_cast_04.mp3",
     "sounds/sfx_herbivicus_cast_05.mp3"
    ],
-   "long": "sounds/long_herbivicus.mp3"
+   "long": "sounds/long_herbivicus.mp3",
+   "ledcolors": [
+    "#FFB600",
+    "#FF8000",
+    "#E2008D"
+   ]
   },
   {
    "key": "immobulus",
@@ -618,7 +790,13 @@
     "sounds/sfx_immobulus_cast_04.mp3",
     "sounds/sfx_immobulus_cast_05.mp3"
    ],
-   "long": "sounds/long_immobulus.mp3"
+   "long": "sounds/long_immobulus.mp3",
+   "ledcolors": [
+    "#202010",
+    "#0C180B",
+    "#CDFFFF",
+    "#53FFF1"
+   ]
   },
   {
    "key": "impedimenta",
@@ -639,7 +817,13 @@
     "sounds/sfx_impedimenta_cast_04.mp3",
     "sounds/sfx_impedimenta_cast_05.mp3"
    ],
-   "long": "sounds/long_impedimenta.mp3"
+   "long": "sounds/long_impedimenta.mp3",
+   "ledcolors": [
+    "#41FFFF",
+    "#FF000D",
+    "#FF002B",
+    "#FF452D"
+   ]
   },
   {
    "key": "incarcerous",
@@ -659,7 +843,13 @@
     "sounds/sfx_incarcerous_cast_04.mp3",
     "sounds/sfx_incarcerous_cast_05.mp3"
    ],
-   "long": "sounds/long_incarcerous.mp3"
+   "long": "sounds/long_incarcerous.mp3",
+   "ledcolors": [
+    "#FF002B",
+    "#FF000D",
+    "#FF452D",
+    "#FF6E45"
+   ]
   },
   {
    "key": "incendio",
@@ -680,7 +870,13 @@
     "sounds/sfx_incendio_cast_04.mp3",
     "sounds/sfx_incendio_cast_05.mp3"
    ],
-   "long": "sounds/long_incendio.mp3"
+   "long": "sounds/long_incendio.mp3",
+   "ledcolors": [
+    "#E51A00",
+    "#FF1100",
+    "#FF8000",
+    "#FFB600"
+   ]
   },
   {
    "key": "langlock",
@@ -700,7 +896,13 @@
     "sounds/sfx_langlock_cast_04.mp3",
     "sounds/sfx_langlock_cast_05.mp3"
    ],
-   "long": "sounds/long_langlock.mp3"
+   "long": "sounds/long_langlock.mp3",
+   "ledcolors": [
+    "#FF002B",
+    "#FF000D",
+    "#FF6E45",
+    "#FF452D"
+   ]
   },
   {
    "key": "locomotor",
@@ -720,7 +922,11 @@
     "sounds/sfx_locomotor_cast_04.mp3",
     "sounds/sfx_locomotor_cast_05.mp3"
    ],
-   "long": "sounds/long_locomotor.mp3"
+   "long": "sounds/long_locomotor.mp3",
+   "ledcolors": [
+    "#E2008D",
+    "#0F000A"
+   ]
   },
   {
    "key": "lumos",
@@ -740,7 +946,11 @@
     "sounds/sfx_lumos_cast_04.mp3",
     "sounds/sfx_lumos_cast_05.mp3"
    ],
-   "long": "sounds/long_lumos.mp3"
+   "long": "sounds/long_lumos.mp3",
+   "ledcolors": [
+    "#FFC864",
+    "#FFB04A"
+   ]
   },
   {
    "key": "lumosmaxima",
@@ -760,7 +970,14 @@
     "sounds/sfx_lumos_maxima_cast_04.mp3",
     "sounds/sfx_lumos_maxima_cast_05.mp3"
    ],
-   "long": "sounds/long_lumosmaxima.mp3"
+   "long": "sounds/long_lumosmaxima.mp3",
+   "ledcolors": [
+    "#C88840",
+    "#E4B140",
+    "#FFC864",
+    "#FFD36A",
+    "#FFB04A"
+   ]
   },
   {
    "key": "meteolojinx",
@@ -781,7 +998,17 @@
     "sounds/sfx_meteolojinx_cast_04.mp3",
     "sounds/sfx_meteolojinx_cast_05.mp3"
    ],
-   "long": "sounds/long_meteolojinx.mp3"
+   "long": "sounds/long_meteolojinx.mp3",
+   "ledcolors": [
+    "#FF3700",
+    "#FF2100",
+    "#060209",
+    "#030205",
+    "#221DFF",
+    "#0524FF",
+    "#FFB600",
+    "#415CEA"
+   ]
   },
   {
    "key": "nox",
@@ -821,7 +1048,19 @@
     "sounds/sfx_orchideous_cast_04.mp3",
     "sounds/sfx_orchideous_cast_05.mp3"
    ],
-   "long": "sounds/long_orchideous.mp3"
+   "long": "sounds/long_orchideous.mp3",
+   "ledcolors": [
+    "#FFB600",
+    "#FF8000",
+    "#FF0000",
+    "#FF452D",
+    "#FF53C1",
+    "#41FFFF",
+    "#980000",
+    "#FF000D",
+    "#E2008D",
+    "#2141DB"
+   ]
   },
   {
    "key": "pestisincendium",
@@ -841,7 +1080,12 @@
     "sounds/sfx_pestis_incendium_cast_04.mp3",
     "sounds/sfx_pestis_incendium_cast_05.mp3"
    ],
-   "long": "sounds/long_pestisincendium.mp3"
+   "long": "sounds/long_pestisincendium.mp3",
+   "ledcolors": [
+    "#980000",
+    "#FF1100",
+    "#E51A00"
+   ]
   },
   {
    "key": "petrificustotalus",
@@ -861,7 +1105,12 @@
     "sounds/sfx_petrificus_totalus_cast_04.mp3",
     "sounds/sfx_petrificus_totalus_cast_05.mp3"
    ],
-   "long": "sounds/long_petrificustotalus.mp3"
+   "long": "sounds/long_petrificustotalus.mp3",
+   "ledcolors": [
+    "#00030F",
+    "#2141DB",
+    "#1541DB"
+   ]
   },
   {
    "key": "piertotumlocomotor",
@@ -882,7 +1131,12 @@
     "sounds/sfx_piertotum_locomotor_cast_04.mp3",
     "sounds/sfx_piertotum_locomotor_cast_05.mp3"
    ],
-   "long": "sounds/long_piertotumlocomotor.mp3"
+   "long": "sounds/long_piertotumlocomotor.mp3",
+   "ledcolors": [
+    "#53FFF1",
+    "#CDFFFF",
+    "#845B25"
+   ]
   },
   {
    "key": "protego",
@@ -903,7 +1157,13 @@
     "sounds/sfx_protego_cast_04.mp3",
     "sounds/sfx_protego_cast_05.mp3"
    ],
-   "long": "sounds/long_protego.mp3"
+   "long": "sounds/long_protego.mp3",
+   "ledcolors": [
+    "#1541DB",
+    "#2141DB",
+    "#CDFFFF",
+    "#845B25"
+   ]
   },
   {
    "key": "quietus",
@@ -924,7 +1184,16 @@
     "sounds/sfx_quietus_cast_04.mp3",
     "sounds/sfx_quietus_cast_05.mp3"
    ],
-   "long": "sounds/long_quietus.mp3"
+   "long": "sounds/long_quietus.mp3",
+   "ledcolors": [
+    "#FFD36A",
+    "#FFC864",
+    "#202010",
+    "#0C180B",
+    "#705922",
+    "#407338",
+    "#FFB04A"
+   ]
   },
   {
    "key": "reducto",
@@ -944,7 +1213,17 @@
     "sounds/sfx_reducto_cast_04.mp3",
     "sounds/sfx_reducto_cast_05.mp3"
    ],
-   "long": "sounds/long_reducto.mp3"
+   "long": "sounds/long_reducto.mp3",
+   "ledcolors": [
+    "#1541DB",
+    "#2141DB",
+    "#202010",
+    "#0C180B",
+    "#0E0C06",
+    "#040603",
+    "#00030F",
+    "#845B25"
+   ]
   },
   {
    "key": "reparo",
@@ -964,7 +1243,15 @@
     "sounds/sfx_reparo_cast_04.mp3",
     "sounds/sfx_reparo_cast_05.mp3"
    ],
-   "long": "sounds/long_reparo.mp3"
+   "long": "sounds/long_reparo.mp3",
+   "ledcolors": [
+    "#0C180B",
+    "#202010",
+    "#211C00",
+    "#291100",
+    "#41FFFF",
+    "#845B25"
+   ]
   },
   {
    "key": "rictusempra",
@@ -984,7 +1271,12 @@
     "sounds/sfx_rictusempra_cast_04.mp3",
     "sounds/sfx_rictusempra_cast_05.mp3"
    ],
-   "long": "sounds/long_rictusempra.mp3"
+   "long": "sounds/long_rictusempra.mp3",
+   "ledcolors": [
+    "#FF000D",
+    "#FF002B",
+    "#FF452D"
+   ]
   },
   {
    "key": "riddikulus",
@@ -1006,7 +1298,13 @@
     "sounds/sfx_riddikulus_cast_04.mp3",
     "sounds/sfx_riddikulus_cast_05.mp3"
    ],
-   "long": "sounds/long_riddikulus.mp3"
+   "long": "sounds/long_riddikulus.mp3",
+   "ledcolors": [
+    "#6E006E",
+    "#705922",
+    "#407338",
+    "#E2008D"
+   ]
   },
   {
    "key": "salviohexia",
@@ -1027,7 +1325,16 @@
     "sounds/sfx_salvio_hexia_cast_04.mp3",
     "sounds/sfx_salvio_hexia_cast_05.mp3"
    ],
-   "long": "sounds/long_salviohexia.mp3"
+   "long": "sounds/long_salviohexia.mp3",
+   "ledcolors": [
+    "#FF002B",
+    "#FF000D",
+    "#FF6E45",
+    "#FF452D",
+    "#FFD36A",
+    "#FFC864",
+    "#FFB04A"
+   ]
   },
   {
    "key": "scourgify",
@@ -1045,7 +1352,11 @@
     "sounds/sfx_scourgify_cast_04.mp3",
     "sounds/sfx_scourgify_cast_05.mp3"
    ],
-   "long": "sounds/long_scourgify.mp3"
+   "long": "sounds/long_scourgify.mp3",
+   "ledcolors": [
+    "#211C00",
+    "#291100"
+   ]
   },
   {
    "key": "silencio",
@@ -1066,7 +1377,11 @@
     "sounds/sfx_silencio_cast_04.mp3",
     "sounds/sfx_silencio_cast_05.mp3"
    ],
-   "long": "sounds/long_silencio.mp3"
+   "long": "sounds/long_silencio.mp3",
+   "ledcolors": [
+    "#53FFF1",
+    "#CDFFFF"
+   ]
   },
   {
    "key": "sonorus",
@@ -1086,7 +1401,15 @@
     "sounds/sfx_sonorus_cast_04.mp3",
     "sounds/sfx_sonorus_cast_05.mp3"
    ],
-   "long": "sounds/long_sonorus.mp3"
+   "long": "sounds/long_sonorus.mp3",
+   "ledcolors": [
+    "#0C180B",
+    "#202010",
+    "#FFC864",
+    "#FFD36A",
+    "#845B25",
+    "#FFB04A"
+   ]
   },
   {
    "key": "stupefy",
@@ -1107,7 +1430,14 @@
     "sounds/sfx_stupefy_cast_04.mp3",
     "sounds/sfx_stupefy_cast_05.mp3"
    ],
-   "long": "sounds/long_stupefy.mp3"
+   "long": "sounds/long_stupefy.mp3",
+   "ledcolors": [
+    "#211C00",
+    "#291100",
+    "#FFC864",
+    "#FF0011",
+    "#980000"
+   ]
   },
   {
    "key": "thecheeringcharm",
@@ -1127,7 +1457,12 @@
     "sounds/sfx_the_cheering_charm_cast_04.mp3",
     "sounds/sfx_the_cheering_charm_cast_05.mp3"
    ],
-   "long": "sounds/long_thecheeringcharm.mp3"
+   "long": "sounds/long_thecheeringcharm.mp3",
+   "ledcolors": [
+    "#FFD36A",
+    "#FFC864",
+    "#FFB04A"
+   ]
   },
   {
    "key": "theforcespell",
@@ -1147,7 +1482,12 @@
     "sounds/sfx_the_force_spell_cast_04.mp3",
     "sounds/sfx_the_force_spell_cast_05.mp3"
    ],
-   "long": "sounds/long_theforcespell.mp3"
+   "long": "sounds/long_theforcespell.mp3",
+   "ledcolors": [
+    "#2141DB",
+    "#1541DB",
+    "#41FFFF"
+   ]
   },
   {
    "key": "thepepperbreathhex",
@@ -1167,7 +1507,12 @@
     "sounds/sfx_the_pepper_breath_hex_cast_04.mp3",
     "sounds/sfx_the_pepper_breath_hex_cast_05.mp3"
    ],
-   "long": "sounds/long_thepepperbreathhex.mp3"
+   "long": "sounds/long_thepepperbreathhex.mp3",
+   "ledcolors": [
+    "#980000",
+    "#FF1100",
+    "#E51A00"
+   ]
   },
   {
    "key": "thesleepingcharm",
@@ -1187,7 +1532,11 @@
     "sounds/sfx_the_sleeping_charm_cast_04.mp3",
     "sounds/sfx_the_sleeping_charm_cast_05.mp3"
    ],
-   "long": "sounds/long_thesleepingcharm.mp3"
+   "long": "sounds/long_thesleepingcharm.mp3",
+   "ledcolors": [
+    "#E2008D",
+    "#0F000A"
+   ]
   },
   {
    "key": "ventus",
@@ -1207,7 +1556,12 @@
     "sounds/sfx_ventus_cast_04.mp3",
     "sounds/sfx_ventus_cast_05.mp3"
    ],
-   "long": "sounds/long_ventus.mp3"
+   "long": "sounds/long_ventus.mp3",
+   "ledcolors": [
+    "#FFB600",
+    "#FF8000",
+    "#291100"
+   ]
   },
   {
    "key": "verdimillious",
@@ -1227,7 +1581,10 @@
     "sounds/sfx_verdimillious_cast_04.mp3",
     "sounds/sfx_verdimillious_cast_05.mp3"
    ],
-   "long": "sounds/long_verdimillious.mp3"
+   "long": "sounds/long_verdimillious.mp3",
+   "ledcolors": [
+    "#37FF3B"
+   ]
   },
   {
    "key": "wingardiumleviosa",
@@ -1247,7 +1604,13 @@
     "sounds/sfx_wingardium_leviosa_cast_04.mp3",
     "sounds/sfx_wingardium_leviosa_cast_05.mp3"
    ],
-   "long": "sounds/long_wingardiumleviosa.mp3"
+   "long": "sounds/long_wingardiumleviosa.mp3",
+   "ledcolors": [
+    "#E4B140",
+    "#C88840",
+    "#FFC864",
+    "#FFB04A"
+   ]
   }
  ]
 }

@@ -53,7 +53,7 @@ let SPELLS=[],A=null,ABTN=null,ASHORT=null,IDX=0;
 const $=s=>document.querySelector(s);
 const W=$('#wash');let WT=null;
 const FADE=c=>{c=c.trim();if(c.length===4)c='#'+c[1]+c[1]+c[2]+c[2]+c[3]+c[3];return c+'7a'};
-function wash(s){const cs=(s.colors&&s.colors.length?s.colors:['#d4af37']);
+function wash(s){const cs=(s.ledcolors&&s.ledcolors.length?s.ledcolors:(s.colors&&s.colors.length?s.colors:['#d4af37']));
   const seq=cs.concat([cs[0]]);
   $('#wflow').style.background='linear-gradient(120deg,'+seq.map(FADE).join(',')+')';
   $('#wblob').style.background=FADE(cs[1]||cs[0]);
