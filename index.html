@@ -30,6 +30,8 @@ h1{margin:0;font-size:30px;letter-spacing:.14em;color:var(--gold);text-shadow:0 
 .pb small{display:block;font-size:9px;opacity:.75;letter-spacing:.1em}
 .empty{text-align:center;color:rgba(242,234,212,.4);padding:30px 0;font-style:italic}
 footer{text-align:center;color:rgba(242,234,212,.35);font-size:11px;margin-top:22px;letter-spacing:.08em}
+#vid{position:fixed;inset:0;z-index:9;display:none;background:#000;align-items:center;justify-content:center}
+#vid video{width:100%;height:100%;object-fit:contain;background:#000}
 
 
 #wash{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s ease;overflow:hidden}
@@ -46,6 +48,7 @@ footer{text-align:center;color:rgba(242,234,212,.35);font-size:11px;margin-top:2
 <input id="search" placeholder="search spells…" autocomplete="off">
 <div id="list"></div>
 <div class="empty" id="empty" style="display:none">no spell by that name</div>
+<div id="vid"><video playsinline preload="none"></video></div>
 <footer>61 spells &middot; sounds play from your phone &middot; nothing to connect</footer>
 </div>
 <script>
@@ -58,6 +61,7 @@ function wash(s){const cs=(s.ledcolors&&s.ledcolors.length?s.ledcolors:(s.colors
   $('#wflow').style.background='linear-gradient(120deg,'+seq.map(FADE).join(',')+')';
   $('#wblob').style.background=FADE(cs[1]||cs[0]);
   W.classList.add('on');clearTimeout(WT);WT=setTimeout(()=>W.classList.remove('on'),9000);}
+function pvideo(){const v=$('#vid'),el=$('#vid video');el.src='sounds/sfx_patronus_doe.mp4';v.style.display='flex';el.play().catch(()=>{});el.onended=()=>{v.style.display='none';el.src='';};v.onclick=()=>{v.style.display='none';el.pause();el.src='';};}
 
 async function init(){
   SPELLS=(await (await fetch('spells.json')).json()).spells;
@@ -82,7 +86,7 @@ function render(q){
       A=new Audio(s.shorts[IDX]); ABTN=sb; ASHORT=sb;
       wash(s);
       A.play().then(()=>{sb.classList.add('playing');}).catch(()=>{});
-      A.onended=()=>{sb.classList.remove('playing');W.classList.remove('on');};
+      A.onended=()=>{sb.classList.remove('playing');W.classList.remove('on');if(s.key==='expectopatronum')pvideo();};
       IDX=(IDX+1)%s.shorts.length; sb.dataset.i=IDX;
       sb.querySelector('small').textContent=String(IDX+1).padStart(2,'0')+' / '+String(s.shorts.length).padStart(2,'0');
     };
@@ -90,7 +94,7 @@ function render(q){
       lb.onclick=()=>{ stop(); A=new Audio(s.long); ABTN=lb;
         wash(s);
         A.play().then(()=>{lb.classList.add('playing');}).catch(()=>{});
-        A.onended=()=>{lb.classList.remove('playing');W.classList.remove('on');};
+        A.onended=()=>{lb.classList.remove('playing');W.classList.remove('on');if(s.key==='expectopatronum')pvideo();};
       };
     }
     L.appendChild(d);
