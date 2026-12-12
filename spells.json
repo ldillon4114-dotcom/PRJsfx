@@ -291,7 +291,7 @@
    "name": "Colloshoo",
    "subtitle": "The Stickfast Jinx",
    "type": "Jinx",
-   "pron": "kawl-OH\u2014shoo",
+   "pron": "kawl-OH—shoo",
    "colors": [
     "#FF000D",
     "#705922",
@@ -523,7 +523,7 @@
     "sounds/sfx_expecto_patronum_cast_04.mp3",
     "sounds/sfx_expecto_patronum_cast_05.mp3"
    ],
-   "long": "sounds/long_expectopatronum.mp3",
+   "long": "sounds/long_expectopatronum_doe.mp3",
    "ledcolors": [
     "#24C86C",
     "#24FF64",
